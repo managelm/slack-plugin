@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/portal.png" alt="ManageLM Portal — server management, health monitoring, command history" width="700">
+  <img src="assets/portal.png" alt="ManageLM dashboard: fleet status, security issues, threats, vulnerabilities and compliance" width="700">
 </p>
 
 ---
